@@ -166,7 +166,7 @@ jobs:
           subject-digest: ${{ steps.push.outputs.digest }}
           push-to-registry: true
 
-      - uses: sigstore/cosign-installer@756fe2d284c7292c4e9b62c8a28f1e5629c59532 # v4.1.3
+      - uses: sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab # v4.1.4
 
       - name: Sign the image (keyless)
         env:
@@ -206,7 +206,7 @@ jobs:
           test -s notes.md || { echo "::error::no section for $VERSION in CHANGELOG.md"; exit 1; }
           cat notes.md
 
-      - uses: sigstore/cosign-installer@756fe2d284c7292c4e9b62c8a28f1e5629c59532 # v4.1.3
+      - uses: sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab # v4.1.4
 
       # The compose file and the settings template are what an operator downloads.
       - name: Checksums and signatures
